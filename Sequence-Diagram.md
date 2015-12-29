@@ -1,0 +1,3 @@
+![airwatch](https://cloud.githubusercontent.com/assets/3422014/12036999/0c3af344-ae19-11e5-9c16-baeabb749bff.png)
+
+* [Edit sequence diagram](https://www.websequencediagrams.com/?lz=dGl0bGUgQWlyd2F0Y2gKClVzZXItPgAICDogR290IGl0IQoAGggtPkRhdGFiYXNlOkdldCBjdXJyZW50IGRhdGEAGQtVc2VyOiBEaXNwbGF5IG1hcCAmAB0OCmxvb3AgZml4ZWQgaW50ZXJ2YWwgc2NoZWR1bGVkIHVwZGF0ZQogICAAgRIJAIEQBW5vdyBBUEk6IEdldCBuZXcAcgYAIAcAFgcAgTIMQVFJADYPAIE1CSBVAF8FADgKAIFQCACBcgxEYXRhIGRlbABbCgCBUw4AFQplbmQK&s=napkin)
