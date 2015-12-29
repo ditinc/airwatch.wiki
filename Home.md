@@ -1,0 +1,3 @@
+Welcome to the airwatch wiki!
+
+* [Our Process](Process)
